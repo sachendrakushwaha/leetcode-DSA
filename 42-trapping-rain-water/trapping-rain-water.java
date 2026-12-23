@@ -10,7 +10,7 @@ class Solution {
                 else water += leftMax - height[l];
                 l++;
             } else {
-                if (height[r] >= rightMax) rightMax = height[r];   // fixed: <= became >=
+                if (height[r] >= rightMax) rightMax = height[r];   
                 else water += rightMax - height[r];
                 r--;
             }
